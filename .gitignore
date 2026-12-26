@@ -1,0 +1,14 @@
+# Build and local-signing outputs (never commit a private keystore)
+build/
+dist/
+*.apk
+*.idsig
+signing/*.p12
+signing/*.jks
+signing/*.keystore
+*.log
+*.tmp
+
+# Local device dumps / research scratch
+research/
+evidence/private/

@@ -1,0 +1,16 @@
+# Shell scripts packaged into the APK must stay LF even on Windows checkouts.
+*.sh text eol=lf
+*.java text eol=lf
+*.md text eol=lf
+# Binary payloads are pinned by SHA-256 and must never be line-ending converted.
+*.jar binary
+*.png binary
+*.apk binary
+assets/timer-arm64 binary
+assets/ksu-magicroot binary
+assets/ksu-libmagicroot.so binary
+assets/wacom-plant binary
+assets/wacom-perm binary
+assets/wacom-ko-patch binary
+assets/wacom-load binary
+assets/wacom-official.ko binary
